@@ -26,7 +26,8 @@ You can add students, list them, and search by name.
 
 | 🎓 |
 |-----|
-| ![Screenshot](./Screenshot 2025-09-07 094945.png) |
+| ![Screenshot](./Screenshot%202025-09-07%20094945.png) |
+
 
 ---
 
